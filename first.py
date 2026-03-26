@@ -1,0 +1,15 @@
+print("nagarjuna"+"10")
+print("david "*5)
+name = 'karthik'
+print(type(name))
+point = 10.67
+print(type(point))
+a=int(input("enter the value of a"))
+b=int(input("enter the value of b"))
+print(a+b)
+print(a-b)
+print(a*b)
+print(a/b)
+print(a//b)
+print(a%b)
+print(a**b)
